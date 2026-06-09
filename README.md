@@ -1,17 +1,50 @@
-# devatlas_lite
+# DevAtlas Lite
 
-A new Flutter project.
+DevAtlas Lite é uma aplicação desenvolvida em Flutter com integração ao Firebase. O sistema permite que usuários gerenciem habilidades técnicas e objetivos de aprendizado, além de pesquisar tecnologias e consultar repositórios públicos através da API do GitHub.
 
-## Getting Started
+## Funcionalidades
 
-This project is a starting point for a Flutter application.
+* Cadastro de usuários
+* Login com e-mail e senha
+* Recuperação de senha
+* Cadastro de habilidades
+* Edição e exclusão de habilidades
+* Cadastro de objetivos
+* Edição e exclusão de objetivos
+* Pesquisa de habilidades
+* Consumo da API pública do GitHub
+* Armazenamento em nuvem com Firebase Firestore
 
-A few resources to get you started if this is your first Flutter project:
+## Tecnologias Utilizadas
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+* Flutter
+* Firebase Authentication
+* Cloud Firestore
+* Firebase Hosting
+* GitHub API
+* Dart
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Requisitos Atendidos
+
+* Autenticação de usuários
+* Registro de usuários
+* Inserção de dados
+* Atualização de dados
+* Recuperação de dados em tempo real
+* Pesquisa de dados
+* Consumo de API pública
+
+## Publicação
+
+Aplicação publicada em:
+
+https://devatlas-lite.web.app
+
+## Repositório
+
+https://github.com/zGardiano/DevAtlas-Lite
+
+## Autor
+
+João Vior Alonso Gardiano | 839588
+
